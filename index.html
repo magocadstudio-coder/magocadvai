@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magocad - Acelere Seus Projetos</title>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1176782174136363');
+      fbq('track', 'PageView');
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none" 
+           src="https://www.facebook.com/tr?id=1176782174136363&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        scroll-behavior: smooth;
+      }
+      .bg-dots {
+        background-image: radial-gradient(circle, #334155 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+      .faq-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+      }
+      .faq-item.active .faq-content {
+        max-height: 200px;
+      }
+      .faq-item.active .chevron-icon {
+        transform: rotate(180deg);
+      }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-white text-slate-900 overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <section class="relative bg-[#0b1120] text-white pt-24 pb-32 px-4 overflow-hidden">
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-full opacity-20 pointer-events-none">
+        <div class="absolute top-20 left-10 w-64 h-64 bg-blue-500 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-20 right-10 w-64 h-64 bg-yellow-500 rounded-full blur-[100px]"></div>
+      </div>
+
+      <div class="max-w-4xl mx-auto text-center relative z-10">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-8 leading-[1.1] tracking-tight">
+          Acelere Seus Projetos no <br />
+          <span class="text-[#60a5fa]">AutoCAD</span> em <span class="text-[#facc15]">10x</span>
+        </h1>
+        
+        <p class="text-lg md:text-2xl text-slate-300 mb-12 max-w-3xl mx-auto font-medium">
+          A biblioteca definitiva de blocos DWG para arquitetos e designers. <br />
+          <span class="font-extrabold text-white">Download imediato</span> e pronto para usar.
+        </p>
+
+        <div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-12 text-[13px] font-semibold text-slate-400 uppercase tracking-wide">
+          <div class="flex items-center gap-2"><i data-lucide="download" class="w-4 h-4 text-blue-400"></i> Download Imediato</div>
+          <div class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-blue-400"></i> Economia de +50h/mês</div>
+          <div class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-blue-400"></i> Garantia de 7 dias</div>
+        </div>
+
+        <a href="https://pay.hotmart.com/Q103258426M?bid=1766012030361" class="inline-flex items-center gap-3 bg-[#facc15] hover:bg-[#eab308] text-[#0f172a] font-extrabold px-12 py-6 rounded-2xl transition-all shadow-[0_10px_30px_rgba(250,204,21,0.2)] group text-xl">
+          Quero os Blocos Agora
+          <i data-lucide="circle-check" class="w-6 h-6"></i>
+        </a>
+        
+        <p class="mt-8 text-lg text-slate-400 font-medium">
+          Por apenas <span class="text-[#facc15] font-black">R$ 6,90</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Feature Grid -->
+    <section class="py-24 px-4 bg-[#f8fafc]">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <span class="text-blue-600 bg-blue-50 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">O Pacote Completo</span>
+          <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mt-6 mb-4">Tudo o que você precisa em um só lugar</h2>
+          <p class="text-slate-500 max-w-2xl mx-auto text-lg">
+            Mais de <span class="font-bold text-slate-900">3.500 itens</span> organizados em pastas intuitivas. Basta navegar, escolher e arrastar para o seu projeto.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Item 1 -->
+          <div class="p-8 rounded-2xl flex flex-col items-center text-center transition-all duration-300 hover:scale-105 shadow-sm bg-white text-slate-900 border border-slate-100">
+            <div class="p-4 rounded-xl mb-4 bg-slate-50 text-slate-700"><i data-lucide="building-2"></i></div>
+            <h3 class="text-xl font-bold mb-1">Arquitetura</h3>
+            <p class="text-sm text-slate-500">Vários modelos</p>
+          </div>
+          <!-- Item 2 -->
+          <div class="p-8 rounded-2xl flex flex-col items-center text-center transition-all duration-300 hover:scale-105 shadow-sm bg-white text-slate-900 border border-slate-100">
+            <div class="p-4 rounded-xl mb-4 bg-slate-50 text-slate-700"><i data-lucide="brush"></i></div>
+            <h3 class="text-xl font-bold mb-1">Design de Interiores</h3>
+            <p class="text-sm text-slate-500">Vários modelos</p>
+          </div>
+          <!-- Item 3 -->
+          <div class="p-8 rounded-2xl flex flex-col items-center text-center transition-all duration-300 hover:scale-105 shadow-sm bg-white text-slate-900 border border-slate-100">
+            <div class="p-4 rounded-xl mb-4 bg-slate-50 text-slate-700"><i data-lucide="sofa"></i></div>
+            <h3 class="text-xl font-bold mb-1">Mobiliário</h3>
+            <p class="text-sm text-slate-500">Vários modelos</p>
+          </div>
+          <!-- Item 4 -->
+          <div class="p-8 rounded-2xl flex flex-col items-center text-center transition-all duration-300 hover:scale-105 shadow-sm bg-white text-slate-900 border border-slate-100">
+            <div class="p-4 rounded-xl mb-4 bg-slate-50 text-slate-700"><i data-lucide="users"></i></div>
+            <h3 class="text-xl font-bold mb-1">Humanização</h3>
+            <p class="text-sm text-slate-500">Vários modelos</p>
+          </div>
+          <!-- Item 5 -->
+          <div class="p-8 rounded-2xl flex flex-col items-center text-center transition-all duration-300 hover:scale-105 shadow-sm bg-white text-slate-900 border border-slate-100">
+            <div class="p-4 rounded-xl mb-4 bg-slate-50 text-slate-700"><i data-lucide="trees"></i></div>
+            <h3 class="text-xl font-bold mb-1">Paisagismo</h3>
+            <p class="text-sm text-slate-500">Vários modelos</p>
+          </div>
+          <!-- Item 6 -->
+          <div class="p-8 rounded-2xl flex flex-col items-center text-center transition-all duration-300 hover:scale-105 shadow-sm bg-white text-slate-900 border border-slate-100">
+            <div class="p-4 rounded-xl mb-4 bg-slate-50 text-slate-700"><i data-lucide="map"></i></div>
+            <h3 class="text-xl font-bold mb-1">Urbanismo</h3>
+            <p class="text-sm text-slate-500">Vários modelos</p>
+          </div>
+          <!-- Item Dark -->
+          <div class="p-8 rounded-2xl flex flex-col items-center text-center transition-all duration-300 hover:scale-105 shadow-sm bg-[#0f172a] text-white">
+            <div class="p-4 rounded-xl mb-4 bg-yellow-500/20 text-yellow-500"><i data-lucide="file-code"></i></div>
+            <h3 class="text-xl font-bold mb-1">Arquivos .DWG</h3>
+            <p class="text-sm text-slate-400">100% Editáveis</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="py-12 px-4 bg-white">
+      <div class="max-w-4xl mx-auto bg-[#0b1120] rounded-[40px] p-10 md:p-16 relative overflow-hidden bg-dots">
+        <div class="relative z-10 flex flex-col md:flex-row gap-12 items-center">
+          <div class="flex-1">
+            <span class="inline-block bg-yellow-400 text-slate-900 text-[10px] font-bold px-3 py-1 rounded mb-6 uppercase tracking-wider">Oferta por tempo limitado</span>
+            <h2 class="text-4xl md:text-5xl font-black text-white mb-10 flex items-center gap-3">
+              <i data-lucide="plus" class="text-yellow-400 w-10 h-10"></i> Leve 2 Bônus Exclusivos
+            </h2>
+            
+            <div class="space-y-4">
+              <div class="flex items-center gap-4 bg-white/5 border border-white/10 p-4 rounded-xl">
+                <div class="bg-blue-600/20 p-2 rounded-lg"><i data-lucide="gift" class="text-blue-400"></i></div>
+                <span class="text-white font-bold">Bônus Especial #1</span>
+              </div>
+              <div class="flex items-center gap-4 bg-white/5 border border-white/10 p-4 rounded-xl">
+                <div class="bg-purple-600/20 p-2 rounded-lg"><i data-lucide="gift" class="text-purple-400"></i></div>
+                <span class="text-white font-bold">Bônus Especial #2</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full md:w-64 bg-white/5 border border-white/10 rounded-3xl p-8 text-center flex flex-col justify-center">
+            <p class="text-slate-400 text-xs font-bold uppercase mb-2 tracking-widest">Valor Separado</p>
+            <p class="text-slate-400 text-2xl font-bold line-through mb-8 opacity-50">R$ 29,90</p>
+            <p class="text-slate-400 text-xs font-bold uppercase mb-1 tracking-widest">Na compra hoje:</p>
+            <p class="text-yellow-400 text-5xl font-black">GRÁTIS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="py-24 px-4 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-4">Pare de perder tempo procurando blocos na internet</h2>
+          <p class="text-slate-500 max-w-2xl mx-auto">
+            Você sabe como é frustrante baixar um arquivo corrompido ou fora de escala bem na hora que precisa entregar o projeto.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <!-- Errado -->
+          <div class="bg-red-50 p-8 md:p-12 rounded-3xl border border-red-100">
+            <h3 class="text-xl font-extrabold text-red-700 mb-8 flex items-center gap-3">
+              <i data-lucide="x-circle" class="w-7 h-7"></i> O jeito difícil (Sem Magocad)
+            </h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3 text-red-600 font-medium"><span class="text-xl leading-none mt-1 opacity-40">•</span> Horas perdidas no Google procurando blocos grátis</li>
+              <li class="flex items-start gap-3 text-red-600 font-medium"><span class="text-xl leading-none mt-1 opacity-40">•</span> Arquivos cheios de vírus ou layers bagunçados</li>
+              <li class="flex items-start gap-3 text-red-600 font-medium"><span class="text-xl leading-none mt-1 opacity-40">•</span> Blocos fora de escala que estragam a plotagem</li>
+              <li class="flex items-start gap-3 text-red-600 font-medium"><span class="text-xl leading-none mt-1 opacity-40">•</span> Desenhos amadores que desvalorizam seu projeto</li>
+              <li class="flex items-start gap-3 text-red-600 font-medium"><span class="text-xl leading-none mt-1 opacity-40">•</span> Estresse desnecessário com prazos apertados</li>
+            </ul>
+          </div>
+
+          <!-- Certo -->
+          <div class="bg-green-50 p-8 md:p-12 rounded-3xl border border-green-100 relative">
+            <div class="absolute -top-3 right-6 bg-green-500 text-white text-[10px] font-bold px-3 py-1 rounded-md uppercase tracking-wider shadow-lg">Recomendado</div>
+            <h3 className="text-xl font-extrabold text-green-700 mb-8 flex items-center gap-3">
+              <i data-lucide="check-circle-2" class="w-7 h-7 text-green-700"></i> O jeito inteligente (Com Magocad)
+            </h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3 text-green-600 font-medium"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 mt-0.5 opacity-60"></i> Biblioteca organizada por pastas intuitivas</li>
+              <li class="flex items-start gap-3 text-green-600 font-medium"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 mt-0.5 opacity-60"></i> Blocos limpos, leves e configurados</li>
+              <li class="flex items-start gap-3 text-green-600 font-medium"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 mt-0.5 opacity-60"></i> Escala correta pronta para usar</li>
+              <li class="flex items-start gap-3 text-green-600 font-medium"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 mt-0.5 opacity-60"></i> Apresentação profissional que encanta o cliente</li>
+              <li class="flex items-start gap-3 text-green-600 font-medium"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 mt-0.5 opacity-60"></i> Mais tempo livre e menos dor de cabeça</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 px-4 bg-[#0b1120]">
+      <div class="max-w-4xl mx-auto">
+        <div class="bg-white rounded-[40px] overflow-hidden shadow-2xl">
+          <div class="bg-[#0f172a] text-white py-10 px-8 text-center border-b border-white/5">
+            <h2 class="text-3xl font-extrabold mb-2 tracking-tight">Pacote Premium Completo</h2>
+            <p class="text-blue-400 font-bold text-sm tracking-wide uppercase">Acesso Imediato + 2 Bônus Exclusivos</p>
+          </div>
+          
+          <div class="p-12 text-center">
+            <div class="flex items-center justify-center gap-4 mb-6">
+              <span class="text-slate-400 line-through text-lg">De R$ 67,90</span>
+              <span class="bg-red-50 text-red-500 font-black text-[10px] px-3 py-1 rounded-full uppercase tracking-wider border border-red-100">90% DE DESCONTO</span>
+            </div>
+
+            <div class="mb-8">
+              <p class="text-slate-800 font-extrabold text-3xl inline-block mr-2">Por apenas</p>
+              <span class="text-slate-900 font-black text-8xl">6,90</span>
+            </div>
+
+            <p class="text-slate-500 font-bold mb-10">Pagamento único. Sem mensalidades.</p>
+
+            <div class="space-y-4 mb-14 inline-block text-left max-w-sm mx-auto">
+              <div class="flex items-center gap-3 text-slate-800 font-bold text-lg">
+                <i data-lucide="check-circle-2" class="w-6 h-6 text-green-500"></i> Biblioteca com 3.500+ Blocos
+              </div>
+              <div class="flex items-center gap-3 text-slate-800 font-bold text-lg">
+                <i data-lucide="check-circle-2" class="w-6 h-6 text-green-500"></i> 2 Bônus Especiais Inclusos
+              </div>
+              <div class="flex items-center gap-3 text-slate-800 font-bold text-lg">
+                <i data-lucide="check-circle-2" class="w-6 h-6 text-green-500"></i> Acesso Vitalício
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-8 max-w-2xl mx-auto">
+              <a href="https://pay.hotmart.com/Q103258426M?bid=1766012030361" class="w-full bg-[#facc15] hover:bg-[#eab308] text-[#0f172a] font-black py-8 px-10 rounded-2xl text-2xl flex items-center justify-center gap-4 transition-transform hover:scale-[1.01] active:scale-[0.98] shadow-xl shadow-yellow-400/10 uppercase tracking-tight">
+                <i data-lucide="download" class="w-7 h-7"></i> QUERO APROVEITAR AGORA
+              </a>
+              
+              <div class="flex flex-col md:flex-row items-center justify-center gap-8 text-[11px] font-bold text-slate-400 uppercase tracking-widest">
+                <div class="flex items-center gap-2"><i data-lucide="shield-check" class="w-5 h-5 text-green-500"></i> PAGAMENTO 100% SEGURO</div>
+                <div class="flex items-center gap-2"><i data-lucide="briefcase" class="w-5 h-5 text-slate-400"></i> ACEITAMOS PIX E CARTÃO</div>
+              </div>
+            </div>
+
+            <div class="mt-20 bg-[#f8fafc] border border-slate-100 rounded-[32px] p-10 flex flex-col md:flex-row items-center gap-10 text-left">
+              <div class="bg-white p-8 rounded-[28px] shadow-sm border border-slate-100 shrink-0">
+                 <i data-lucide="shield-check" class="w-14 h-14 text-slate-900"></i>
+              </div>
+              <div>
+                <h4 class="text-2xl font-black text-slate-900 mb-3">Garantia Blindada de 7 Dias</h4>
+                <p class="text-slate-500 text-base leading-relaxed font-medium">
+                  O risco é todo nosso. Se você baixar e achar que a biblioteca não vai acelerar seus projetos, nós devolvemos 100% do seu dinheiro. Sem perguntas.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 px-4 bg-white">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 text-center mb-16">Perguntas Frequentes</h2>
+        
+        <div class="space-y-4">
+          <div class="faq-item border border-slate-200 rounded-lg bg-white overflow-hidden mb-3">
+            <button class="faq-btn w-full px-6 py-4 flex items-center justify-between text-left hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-700">Como recebo o acesso aos blocos?</span>
+              <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform"></i>
+            </button>
+            <div class="faq-content px-6 text-slate-600 text-sm leading-relaxed">
+              <div class="pb-4 pt-2 border-t border-slate-100">O acesso é imediato após a confirmação do pagamento. Você receberá um e-mail com o link de download direto para todos os arquivos e bônus.</div>
+            </div>
+          </div>
+          <!-- Repetir para outros itens -->
+          <div class="faq-item border border-slate-200 rounded-lg bg-white overflow-hidden mb-3">
+            <button class="faq-btn w-full px-6 py-4 flex items-center justify-between text-left hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-700">O pagamento é único ou mensalidade?</span>
+              <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform"></i>
+            </button>
+            <div class="faq-content px-6 text-slate-600 text-sm leading-relaxed">
+              <div class="pb-4 pt-2 border-t border-slate-100">O pagamento é único! Você paga apenas uma vez e tem acesso vitalício à biblioteca e a todas as futuras atualizações.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0b1120] text-slate-400 py-20 px-4 text-center">
+      <div class="max-w-7xl mx-auto">
+        <h3 class="text-2xl font-black text-white mb-4">Magocad</h3>
+        <p class="text-[10px] font-medium opacity-50 mb-2">© 2025 Magocad Blocos. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      // Iniciar ícones
+      lucide.createIcons();
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.parentElement;
+          item.classList.toggle('active');
+        });
+      });
+    </script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
